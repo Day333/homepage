@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-02",
+    "content": "I received <strong>20,000 Qoder credits</strong> through the <strong>Qoder Research Program</strong> to support my research.",
+    "links": [
+      { "text": "Announcement", "url": "https://mp.weixin.qq.com/s/EuIvlSiIvNWPLr3OhFBvaA" },
+      { "text": "Application", "url": "https://alidocs.dingtalk.com/notable/share/form/v01maOgB4wyEm37KqWN_wqiGk2F_MeCQLdV" }
+    ]
+  },
+  {
     "date": "2026-10-15",
     "content": "Two papers, MSAR and CvLoss, have been accepted to <strong>NeurIPS 2026</strong>. See you in Sydney!",
     "links": [
