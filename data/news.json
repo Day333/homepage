@@ -11,6 +11,8 @@
     "date": "2026-10-15",
     "content": "Two papers, MSAR and CvLoss, have been accepted to <strong>NeurIPS 2026</strong>. See you in Sydney!",
     "links": [
+      { "text": "MSAR Paper", "url": "https://neurips.cc/virtual/2026/loc/sydney/poster/149231" },
+      { "text": "MSAR Code", "url": "https://github.com/BenchCouncil/MSAR" },
       { "text": "CvLoss Paper", "url": "https://arxiv.org/abs/2608.05742" },
       { "text": "CvLoss Code", "url": "https://github.com/Day333/CvLoss" }
     ]
