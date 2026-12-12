@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-13",
+    "content": "I will be in <strong>Brisbane</strong> from <strong>December 14 to 17</strong> to attend the <strong>37th Australasian Database Conference (ADC 2026)</strong>. See you there!",
+    "links": [
+      { "text": "Conference", "url": "https://adc-conference.github.io/2026/" }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "content": "I will attend <strong>NeurIPS 2026</strong> from <strong>December 6 to 12</strong>. See you there!",
     "links": []
