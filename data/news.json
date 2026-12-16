@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-16",
+    "content": "Our paper \"CIRNet: Spectral Impulse-Response Forecasting for Single-Cell Optogenetic Control\" received the <strong>Best Paper Award</strong> at <strong>ADC 2026</strong>!",
+    "links": [
+      { "text": "Conference", "url": "https://adc-conference.github.io/2026/" }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "content": "I will be in <strong>Brisbane</strong> from <strong>December 14 to 17</strong> to attend the <strong>37th Australasian Database Conference (ADC 2026)</strong>. See you there!",
     "links": [
