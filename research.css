@@ -16,6 +16,7 @@
 .research-work-authors { font-size: 14px; color: #444; margin: 0; line-height: 1.65; }
 .research-work-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; font-size: 14px; margin-top: 2px; }
 .research-work-venue { font-style: italic; }
+.research-work-award { font-weight: 600; }
 .research-work-links { display: inline-flex; flex-wrap: wrap; gap: 10px; }
 .research-work-link::before { content: '['; }
 .research-work-link::after { content: ']'; }

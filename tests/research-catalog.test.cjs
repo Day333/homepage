@@ -22,10 +22,10 @@ test('both current and cached legacy data retain all eight time-series papers', 
     for (const input of [publications, legacyPublications]) {
         const catalog = buildCatalog(input, research);
         const timeSeriesTitles = Array.from(catalog.filter(work => work.researchArea === 'time-series'), work => work.title).sort();
-        assert.equal(catalog.length, 14);
+        assert.equal(catalog.length, 15);
         assert.equal(timeSeriesTitles.length, 8);
         assert.deepEqual(timeSeriesTitles, expectedTimeSeriesTitles);
-        assert.equal(new Set(catalog.map(work => work.id)).size, 14);
+        assert.equal(new Set(catalog.map(work => work.id)).size, 15);
     }
 });
 

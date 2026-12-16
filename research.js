@@ -1,6 +1,6 @@
 'use strict';
 
-const researchDataVersion = '20261015-academic';
+const researchDataVersion = '20261216-cirnet';
 
 function buildResearchCatalog(publications, research) {
     // Older copies of the selected time-series papers do not have category IDs.
@@ -39,6 +39,7 @@ function venueLabel(work) {
     else if (venue.includes('Information Forensics')) short = 'IEEE TIFS';
     else if (venue.includes('ICIC')) short = 'ICIC';
     else if (venue.includes('CCIS')) short = 'IEEE CCIS';
+    else if (venue.includes('(ADC)')) short = 'ADC';
     else if (/arxiv|preprint/i.test(venue)) short = 'Preprint';
     return short + (work.year ? ' ' + work.year : '');
 }
@@ -50,6 +51,7 @@ function renderWork(work) {
     const venue = element('span', 'research-work-venue', venueLabel(work));
     if (/arxiv|preprint/i.test(work.venue || 'Preprint')) venue.classList.add('is-preprint');
     metadata.appendChild(venue);
+    if (work.award) metadata.appendChild(element('span', 'research-work-award', work.award));
     const title = element('h3', 'research-work-title');
     const paper = (work.tags || []).find(tag => tag.text === 'Paper' && tag.link && tag.link !== '#');
     if (paper) {

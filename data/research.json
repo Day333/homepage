@@ -52,6 +52,16 @@
       "tags": [{ "text": "Paper", "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=OL19JdwAAAAJ&citation_for_view=OL19JdwAAAAJ:WF5omc3nYNoC" }]
     },
     {
+      "id": "cirnet",
+      "researchArea": "ai4science",
+      "title": "CIRNet: Spectral Impulse-Response Forecasting for Single-Cell Optogenetic Control",
+      "authors": "<strong>Kuiye Ding</strong>, Hanchen Wang, Wenjie Zhang",
+      "venue": "Australasian Database Conference (ADC)",
+      "year": "2026",
+      "award": "Best Paper Award",
+      "tags": []
+    },
+    {
       "id": "ic-thermbench",
       "researchArea": "ai4science",
       "title": "IC-ThermBench: An Open, Progressive Benchmark for Generalizable 2.5D/3D-IC Thermal Learning",
